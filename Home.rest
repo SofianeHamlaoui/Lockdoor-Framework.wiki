@@ -2,14 +2,14 @@
 
    <h1 align="center">
 
-.. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/logo.png 
+.. image:: ./pictures/logo.png 
    :height: 50px
    :width: 50 px
    
 .. raw:: html
 
    <br class="title">
-   Lockdoor Penetsting Framework
+   Lockdoor Pentesting Framework
    <br>
 .. raw:: html
 
@@ -46,7 +46,7 @@ Resources and cheatsheets: (Added value)
 
 
    - **Cheatsheets**: Everyone can forget something on processing or a tool use, or even some trciks. Here comes the Cheatsheets (Added value) role ! there are cheatsheets about everything, every tool on the framework and any enumeration,exploitation and post-exploitation techniques.
-
+    
 =============
 Lockdoor Tools contents: 
 =============
@@ -86,7 +86,6 @@ Lockdoor Tools contents:
       - HTTPoxyScan : HTTPoxy Exploit Scanner by 1N3
       - CMSmap : CMS scanner 
       - BruteXSS : BruteXSS is a tool to find XSS vulnerabilities in web application
-      - PyFiScan : web-application vulnerability and version scanner 
       - J-dorker : Website List grabber from Bing
       - droopescan : scanner , identify , CMSs , Drupal , Silverstripe. 
       - ptiva : Web Application Scanne
@@ -94,7 +93,6 @@ Lockdoor Tools contents:
       - Priv8SqliTool : Find Sqli Targets v
       - SqliV : massive SQL injection vulnerability scanner
       - AtScan : Advanced dork Search & Mass Exploit Scanner 
-      - ToolB0x : penetration testing and information gathering!
       - WPSeku : Wordpress Security Scanner
       - WpBrute : Wordpress BruteForce Tools
       - Wpscan : A simple Wordpress scanner written in python
@@ -314,4 +312,3 @@ Lockdoor Resources contents:
    - `Google Hacking DataBase <ToolsResources/GHDB.pdf>`_
    
    - `Google Fu  <ToolsResources/Google FU.pdf>`_
-
