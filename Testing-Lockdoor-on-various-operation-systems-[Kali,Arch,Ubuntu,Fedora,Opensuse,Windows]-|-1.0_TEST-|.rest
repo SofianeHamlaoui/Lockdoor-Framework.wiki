@@ -30,4 +30,4 @@
 =============
 - [~] - Windows - [~] -
 =============
-.. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/gifs/Windows.gif 
+.. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/gifs/windows.gif 
