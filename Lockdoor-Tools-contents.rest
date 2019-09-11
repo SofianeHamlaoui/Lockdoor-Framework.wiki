@@ -118,7 +118,6 @@
   
 **Post Exploitation:**:
 --------------------------
-   -Tools : 
       - TheFatRat : massive exploiting tool
 
 **Reverse Engineering**:
