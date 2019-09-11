@@ -8,6 +8,11 @@
 .. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/gifs/kali.gif 
 
 =============
+- [~] - Arch Linux - [~] -
+=============
+.. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/gifs/archlinux.gif 
+
+=============
 - [~] - Ubuntu - [~] -
 =============
 .. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/gifs/ubuntu.gif 
