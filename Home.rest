@@ -2,7 +2,7 @@
 
    <h1 align="center">
 
-.. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/logo.png 
+.. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/logos/logo205x250.gif 
    :height: 50px
    :width: 50 px
    
