@@ -48,3 +48,27 @@ Resources and cheatsheets: (Added value)
 
 
    - **Cheatsheets**: Everyone can forget something on processing or a tool use, or even some trciks. Here comes the Cheatsheets (Added value) role ! there are cheatsheets about everything, every tool on the framework and any enumeration,exploitation and post-exploitation techniques.
+
+=============
+`Installation <https://github.com/SofianeHamlaoui/Lockdoor-Framework/wiki/Installation>`_
+=============
+
+=============
+`Versions <https://github.com/SofianeHamlaoui/Lockdoor-Framework/wiki/Versions>`_
+=============
+
+=============
+`Screenshots <https://github.com/SofianeHamlaoui/Lockdoor-Framework/wiki/Screenshots>`_
+=============
+
+=============
+`Tests <https://github.com/SofianeHamlaoui/Lockdoor-Framework/wiki/Tests>`_
+=============
+
+=============
+`Lockdoor Resources contents <https://github.com/SofianeHamlaoui/Lockdoor-Framework/wiki/Lockdoor-Resources-contents>`_
+=============
+
+=============
+`Lockdoor Tools contents <https://github.com/SofianeHamlaoui/Lockdoor-Framework/wiki/Lockdoor-Tools-contents>`_
+=============
