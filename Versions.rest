@@ -1,6 +1,24 @@
 **WARNING: Project is still in version 0.6 BETA. It is still under active development 
 and bugs might be present.**
 
+12/2019 : 2.0
+--------------------------
+   - Information Gathring Tools (21)
+   - Web Hacking Tools(15)
+   - Reverse Engineering Tools (15)
+   - Exploitation Tools (6)
+   - Pentesting & Security Assessment Findings Report Templates (6)
+   - Password Attack Tools (4)
+   - Shell Tools + Blackarch's Webshells Collection (4)
+   - Walk Throughs & Pentest Processing Helpers (3)
+   - Encryption/Decryption Tools (2)
+   - Social Engineering tools (1)
+   - All you need as Privilege Escalation scripts and exploits
+   - Working on Kali,Ubuntu,Arch,Fedora,Opensuse and Windows (Cygwin)
+
+.. image:: https://img.youtube.com/vi/_agvb29FQrs/maxresdefault.jpg
+   :target: https://www.youtube.com/watch?v=_agvb29FQrs
+
 09/2019 : 1.0Beta
 --------------------------
    - Information Gathring Tools (21)
@@ -27,4 +45,4 @@ and bugs might be present.**
    - Some bugs That I'm fixing with time so don't worry about that. 
     .. raw:: html
    
-.. image:: https://raw.githubusercontent.com/SofianeHamlaoui/Lockdoor-Framework/master/pictures/gifs/kali.gif
+.. image:: https://up.sofianehamlaoui.me/lockdoor/gifs/kali.gif
